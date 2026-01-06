@@ -1,0 +1,16 @@
+# Unreal Engine
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Visual Studio / IDE
+.vs/
+*.sln
+*.VC.db
+*.VC.opendb
+
+# Build / OS
+*.log
+*.tmp
+.DS_Store
